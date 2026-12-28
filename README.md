@@ -1,10 +1,14 @@
-# Hi, I'm Javier Martinez 👋
+# Hi, I'm Javier Martínez 👋
 
-### Senior Full Stack Developer | Tech Lead
+### Senior Full Stack Developer | Software Engineer | Tech Lead
 
-I'm a software developer focused on building scalable, maintainable and reliable web applications. I enjoy designing software architectures, improving development workflows and helping teams deliver high-quality products.
+Senior Full Stack Developer with 6+ years of professional experience building and evolving web applications. Specialized in **Node.js, TypeScript and backend development**, with experience across Angular and React.
 
-My interests include full-stack development, software architecture, code quality, cybersecurity and developer tooling.
+Since 2023, I've also taken on technical leadership responsibilities, coordinating a team of developers, contributing to architectural decisions, reviewing code and helping deliver maintainable software.
+
+I enjoy solving engineering problems, improving development workflows and building tools that make software development more efficient.
+
+📍 Mataró, Barcelona · Open to remote opportunities.
 
 ---
 
@@ -18,53 +22,73 @@ My interests include full-stack development, software architecture, code quality
 **Frontend**
 - Angular
 - React
+- RxJS
 - Vite
 
 **Backend**
 - Node.js
 - LoopBack
+- Express
 - REST APIs
 
 **Databases & Search**
 - MongoDB
 - Elasticsearch
+- MySQL
+
+**Architecture & Engineering**
+- Clean Architecture
+- Hexagonal Architecture
+- SOLID
+- Design Patterns
+- Nx
 
 **Testing & Code Quality**
 - Jest
 - Vitest
+- Playwright
 - Testing Library
 - SonarQube
 - Snyk
 
-**Tools & Infrastructure**
-- Git
-- GitHub Actions
-- Docker
+**Cloud & DevOps**
 - AWS
+- Cloudflare Workers
+- Docker
+- CI/CD
+- GitHub Actions
+
+**Tools**
+- Git
+- Jira
+- Confluence
 - pnpm
+- npm
 
 ---
 
 ### 🚀 Featured Projects
 
-| Project | Description |
-|---|---|
-| [FrontForgeKit](https://github.com/xavi14martinez/FrontForgeKit) | A CLI toolkit to scaffold and configure frontend projects with consistent development standards. |
-| [WhereWeMeet](https://github.com/xavi14martinez/WhereWeMeet) | A location-based application designed to find fair meeting points between multiple participants. |
-| [Doomy](https://github.com/xavi14martinez/Doomy) | A software project exploring modern web development practices. |
-| [SpecFirst](https://github.com/xavi14martinez/specfirst) | A project focused on specification-driven development. |
-| [SSO](https://github.com/xavi14martinez/SSO) | An academic project exploring Single Sign-On authentication. |
+| Project | Description | Links |
+|---|---|---|
+| **FrontForgeKit** | Modular Node.js and TypeScript CLI to scaffold frontend projects and extend existing applications with development tools and production-ready capabilities. | [GitHub](https://github.com/xavi14martinez/FrontForgeKit) · [npm](https://www.npmjs.com/package/frontforgekit) |
+| **Portfolio** | Multilingual professional portfolio built with React and TypeScript, featuring a conversational AI assistant powered by a serverless backend. | [Live demo](https://cv.javiermartinez.workers.dev/) · [GitHub](https://github.com/xavi14martinez/cv_web) |
+| **Doomy** | Angular e-commerce frontend demonstrating a complete shopping experience, including product discovery, cart, checkout, order management, accessibility and automated testing. | [Live demo](https://doomy.javiermartinez.workers.dev/) · [GitHub](https://github.com/xavi14martinez/Doomy) |
+| **SpecFirst** | Requirements-first engineering workflow for AI coding agents, covering requirements discovery, planning, controlled implementation and evidence-based verification. | [GitHub](https://github.com/xavi14martinez/specfirst) |
+| **Where We Meet** | React application that calculates geographically fair meeting points and helps groups discover nearby places through interactive maps. | [Live demo](https://wherewemeet.javiermartinez.workers.dev/) |
+| **SSO** | Academic Single Sign-On authentication project developed with Node.js, Express, Keycloak and OpenID Connect as part of my Cybersecurity and Privacy master's degree. | [GitHub](https://github.com/xavi14martinez/SSO) |
 
 ---
 
-### 🎯 Areas of Interest
+### 🎯 Professional Focus
 
-- Software architecture and maintainable code.
-- Full-stack application development.
-- Developer experience and automation.
-- Testing strategies and continuous integration.
+- Backend development with Node.js and TypeScript.
+- Full-stack application architecture and engineering.
+- Technical leadership and developer mentoring.
+- Code quality, testing and maintainability.
+- API design and third-party integrations.
+- CI/CD automation and developer experience.
 - Application security and privacy.
-- Technical leadership and engineering practices.
 
 ---
 
@@ -72,7 +96,9 @@ My interests include full-stack development, software architecture, code quality
 
 - **LinkedIn:** [linkedin.com/in/javiermartinezabril14](https://www.linkedin.com/in/javiermartinezabril14/)
 - **Portfolio:** [cv.javiermartinez.workers.dev](https://cv.javiermartinez.workers.dev/)
+- **GitHub:** [@xavi14martinez](https://github.com/xavi14martinez)
+- **Email:** xavier14martinez@gmail.com
 
 ---
 
-*Always learning, building and improving.*
+*Building software, improving engineering practices and helping teams deliver better products.*
