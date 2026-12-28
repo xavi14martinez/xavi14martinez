@@ -70,7 +70,8 @@ My interests include full-stack development, software architecture, code quality
 
 ### 📫 Connect with me
 
-- GitHub: [@xavi14martinez](https://github.com/xavi14martinez)
+- **LinkedIn:** [linkedin.com/in/javiermartinezabril14](https://www.linkedin.com/in/javiermartinezabril14/)
+- **Portfolio:** [cv.javiermartinez.workers.dev](https://cv.javiermartinez.workers.dev/)
 
 ---
 
